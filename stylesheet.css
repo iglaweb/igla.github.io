@@ -140,3 +140,13 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
+
+#email {
+	display: inline-block;
+	margin-top: 12px;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 300;
+}
+#email::before { content: "igor";  } 
+#email::after { content: ".lashkov\40gmail.com"; }
